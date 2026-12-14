@@ -1149,6 +1149,45 @@ footer{background:#f6f2e8!important;border-top:1px solid rgba(36,29,20,.08)!impo
 #pipeline::before,#pipeline::after,.goals-ring,.goals-ring2{display:none!important}
 </style>
 <style>.fx-hb div{grid-template-columns:150px 1fr 40px!important;font-size:12px!important}.fx-cap{line-height:1.5;font-size:11.5px!important;margin-top:12px!important;color:#3f6b5a!important}@media(max-width:600px){.fx-hb div{grid-template-columns:110px 1fr 34px!important}}#loved-by{background:#fbf9f4!important}#ace{background:#f6f2e8!important}.ix-note{margin-top:18px!important}</style>
+<style id="motion3">
+.m-in{opacity:0;transform:translateY(28px);transition:opacity .85s cubic-bezier(.22,1,.36,1),transform .85s cubic-bezier(.22,1,.36,1);transition-delay:var(--d,0s);will-change:opacity,transform}
+.m-in.on{opacity:1;transform:none}
+.m-in.m-scale{transform:translateY(24px) scale(.97)}.m-in.m-scale.on{transform:none}
+@keyframes h3up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.hero3 h1{animation:h3up 1s cubic-bezier(.22,1,.36,1) .05s both}
+.hero3 .h3-sub{animation:h3up 1s cubic-bezier(.22,1,.36,1) .28s both}
+.hero3 .h3-btn{animation:h3up 1s cubic-bezier(.22,1,.36,1) .45s both}
+.hero3 .h3-checks li{animation:h3up .9s cubic-bezier(.22,1,.36,1) both}
+.hero3 .h3-checks li:nth-child(1){animation-delay:.62s}.hero3 .h3-checks li:nth-child(2){animation-delay:.72s}.hero3 .h3-checks li:nth-child(3){animation-delay:.82s}
+.hero3 h1 em{animation:h3up 1s cubic-bezier(.22,1,.36,1) .2s both}
+@keyframes wdrift{from{transform:translateX(-2%)}to{transform:translateX(2%)}}
+.wave3 path,.tl-wave path{animation:wdrift 9s ease-in-out infinite alternate}
+.wave3 path+path,.tl-wave path+path{animation-duration:12s;animation-direction:alternate-reverse}
+@keyframes mgrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes mgrowy{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.rv-fl,.ex-fl{transform-origin:left;animation:mgrow .9s cubic-bezier(.22,1,.36,1) both}
+.rv-br:nth-of-type(2) .rv-fl,.ex-br:nth-of-type(2) .ex-fl{animation-delay:.08s}
+.rv-br:nth-of-type(3) .rv-fl,.ex-br:nth-of-type(3) .ex-fl{animation-delay:.16s}
+.rv-br:nth-of-type(4) .rv-fl,.ex-br:nth-of-type(4) .ex-fl{animation-delay:.24s}
+.rv-col{transform-origin:bottom;animation:mgrowy .8s cubic-bezier(.22,1,.36,1) both}
+.rv-col:nth-child(2){animation-delay:.08s}.rv-col:nth-child(3){animation-delay:.16s}.rv-col:nth-child(4){animation-delay:.24s}.rv-col:nth-child(5){animation-delay:.32s}
+.by-mini .bars i{transform-origin:bottom;transform:scaleY(0)}
+.by-card.on .bars i{animation:mgrowy .9s cubic-bezier(.22,1,.36,1) both}
+.by-card.on .bars i:nth-child(2){animation-delay:.1s}.by-card.on .bars i:nth-child(3){animation-delay:.2s}.by-card.on .bars i:nth-child(4){animation-delay:.3s}.by-card.on .bars i:nth-child(5){animation-delay:.4s}
+.by-card.on .bars i{transform:none}
+.rv-stage,.ex-card,.by-card,.tl-ic,.q,.step,.sig,.ix-panel,.form{transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s,border-color .35s}
+.rv-stage:hover,.ex-card:hover{transform:translateY(-4px);box-shadow:0 32px 70px rgba(14,71,59,.18)}
+.by-card:hover{transform:translateY(-5px);box-shadow:0 26px 60px rgba(14,71,59,.14)}
+.by-card.go:hover{box-shadow:0 30px 70px rgba(29,158,117,.26)}
+.tl-col:hover .tl-ic{transform:translateY(-4px) scale(1.04);box-shadow:0 14px 30px rgba(29,158,117,.2)}
+.rv-tab{transition:padding .25s,background .25s}.rv-tab:hover{background:rgba(29,158,117,.05)}
+.rv-tab strong,.ex-steps button,.ix-tab{transition:color .2s,transform .2s,background .2s,border-color .2s}
+.ex-steps button:hover .ex-c{transform:scale(1.08);border-color:#1d9e75}
+.h3-btn svg,.btn svg{transition:transform .25s cubic-bezier(.22,1,.36,1)}.h3-btn:hover svg,.btn:hover svg{transform:translateX(5px)}
+.ix-link{display:inline-block;transition:transform .2s}.ix-link:hover{transform:translateX(4px);text-decoration:none}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){.m-in{opacity:1!important;transform:none!important;transition:none!important}.hero3 *,.wave3 path,.tl-wave path,.rv-fl,.ex-fl,.rv-col{animation:none!important}.by-mini .bars i{transform:none}}
+</style>
 </head>
 <body><div style="display:none" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="86" height="54" viewBox="0 0 115.245 72.029" style="overflow:visible"> <g id="Group_431" data-name="Group 431"> <path id="Path_965" data-name="Path 965" d="M923.533,288.136a.569.569,0,0,0-.445.326c-1.032,2.243-8.727,15.094-3.092,16.044,3.366.568,6.608-3.472,9.867-8.338.561-.57,0-.616-.488-.254-3.2,4.5-5.528,6.782-7.217,6.654-2.154-.163,4.979-11.671,4.678-13.3-.256-1.393-2.442-1.24-3.3-1.129" transform="translate(-847.476 -265.951)" fill="#ffffff"/> <path id="Path_966" data-name="Path 966" d="M817.8,292.888c1.577-2.97,1.2-4.435.3-4.606-2.864-.545-8.309,10.353-5.45,10.592,2.051.171,5.152-5.986,5.152-5.986l.632,2.48s-3.457,7.654-8.371,6.905c-6.019-.917-1.339-16.714,7.231-16.512,3.514.083,3.727,2.622,3.137,5.571-.313,1.567-2.925,2.112-2.629,1.556" transform="translate(-745.359 -263.82)" fill="#ffffff"/> <path id="Path_967" data-name="Path 967" d="M374.992,278.237c.416-3.038.407-5.53-.706-5.572-3.551-.133-9.132,13.84-5.64,13.512,3.847-.362,6.346-7.94,6.346-7.94l-.017,4.438s-2.993,6.62-8.315,6.518c-7.448-.143-3.021-18.665,6.508-19.351,4.286-.309,4.245,3.583,3.472,6.849-.45,1.9-1.753,2.315-1.648,1.546" transform="translate(-335.05 -249.109)" fill="#ffffff"/> <path id="Path_968" data-name="Path 968" d="M766.4,319.932s.045,2.046,1.094,2.783c.892.627,3.059.352,4.816-1.2.18.538-.4,1.146-.4,1.146-1.668,1.235-3.887,1.694-5.259,1.086Z" transform="translate(-707.556 -295.369)" fill="#ffffff"/> <path id="Path_969" data-name="Path 969" d="M1141.115,283.344c-2.015-.438-9.943-.206-16.766.93a4.114,4.114,0,0,1-1.066-3.458c.691-1.895,3.456-2.132,5.806-1.726,0,0,.857-2.182-.4-3.094-2.334-1.7-7.691-.342-8.586,3.094a6.916,6.916,0,0,0,1.382,5.7c-3.719.888-6.883,2.015-7.573,3.775-2.536,6.467,11.169,6.068,12.549,1.488a2.811,2.811,0,0,0,.119-.469c.286-2.434-2.274-3.272-2.286-3.273s.349-.057,1.252-.118h.019c.212-.012.426-.022.642-.031.544-.024.944-.041,1.5-.052h.052a79.214,79.214,0,0,1,8.583.306l.018,0a25.62,25.62,0,0,1,6.409,1.2s2.074-3.458-1.658-4.271m-17.863,4.676c-.138,1.759-6.665,2.985-6.585.682.039-1.139,2.763-1.868,6.053-2.258a3.05,3.05,0,0,1,.532,1.576" transform="translate(-1028.104 -254.132)" fill="#ffffff"/> <path id="Path_970" data-name="Path 970" d="M1165.923,576.208a1.1,1.1,0,0,0-.836-.384,1.225,1.225,0,1,0,.874,2.094l.874,1.066a2.593,2.593,0,0,1-1.768.615,2.549,2.549,0,1,1-.01-5.091,2.634,2.634,0,0,1,1.777.644Z" transform="translate(-1073.145 -530.4)" fill="#ffffff"/> <path id="Path_971" data-name="Path 971" d="M1232.978,579.6a2.531,2.531,0,0,1-2.651-2.565,2.659,2.659,0,0,1,5.312,0,2.534,2.534,0,0,1-2.661,2.565m0-3.785a1.135,1.135,0,0,0-1.124,1.22,1.137,1.137,0,1,0,1.124-1.22" transform="translate(-1135.868 -530.399)" fill="#ffffff"/> <path id="Path_972" data-name="Path 972" d="M1321.142,579.676v-2.613c0-.548-.125-1.009-.682-1.009-.538,0-.8.5-.8,1.037v2.584h-1.575v-2.728c0-.548-.211-.893-.682-.893-.5,0-.788.451-.788,1.028v2.594h-1.585v-4.784h1.527v.663h.019a1.6,1.6,0,0,1,1.431-.8,1.507,1.507,0,0,1,1.441.817,1.711,1.711,0,0,1,1.527-.817,1.75,1.75,0,0,1,1.739,1.96v2.959Z" transform="translate(-1214.07 -530.63)" fill="#ffffff"/> <path id="Path_973" data-name="Path 973" d="M1086.832,589.725a1.732,1.732,0,1,1-1.732-1.732,1.732,1.732,0,0,1,1.732,1.732" transform="translate(-1000.192 -542.849)" fill="#ffffff"/> <path id="Path_974" data-name="Path 974" d="M1409.885,416.474h0l-.018,0,.019,0" transform="translate(-1301.624 -384.497)" fill="#ffffff"/> <path id="Path_975" data-name="Path 975" d="M993.839,0c-7.377.292-16.969,20.887-21.887,36.3a21.435,21.435,0,0,0,2.618-2.427,21.092,21.092,0,0,1-3.23,4.041,58.708,58.708,0,0,0-2.6,12.695c-.089,4.423,2.9,4.9,2.9,4.9a98.882,98.882,0,0,1,5.773-23.883C987.223,22.251,1002.943-.356,993.839,0m.187,2.134c3.628.39-7.663,19.3-15.848,27.338,5.976-15.388,14.007-27.536,15.848-27.338" transform="translate(-894.36 0)" fill="#ffffff"/> <path id="Path_976" data-name="Path 976" d="M613.139,285.37a6.333,6.333,0,0,0,2.065.164c.729-3.589.057-6.834-2.307-6.953a3.088,3.088,0,0,0-1.262.178,3.4,3.4,0,0,0-2.349-.478c-8.482.322-12.937,16.656-4.307,17.373,5.181.431,8.787-4.714,10.059-9.38a7.113,7.113,0,0,1-1.9-.905m-6.979,7.213c-4.025.229-.389-10.041,3.8-11.395a3.869,3.869,0,0,0,1.522,3.737s-1.713,7.452-5.323,7.658" transform="translate(-554.223 -256.91)" fill="#ffffff"/> <path id="Path_977" data-name="Path 977" d="M64.422,290.467a154.386,154.386,0,0,0-23.86-.807c3.425-11.131,4.656-21.578,7.629-22.422-.718-1.217-3.121-1.965-5.125-.636-2.592,1.719-3.606,12.342-6.9,23.246C17.607,290.923.261,296,0,307.563c-.25,11.234,14.615,12.234,24.467,6.591,6.545-3.749,10.943-10.356,13.661-17.61.452-1.207,1.1-2.941,1.1-2.941l-1.985-.568c.778-.061,2.234-.07,2.235-.073q2.493-.077,5.074-.073h0a167.017,167.017,0,0,1,22.723,1.753s.927-3.661-2.861-4.174M17.645,313.439c-10.3,2.585-15.388-1.473-14.842-6.393.983-8.86,15.337-12.8,32.284-13.879-3.236,9.3-8.3,17.977-17.443,20.272" transform="translate(0 -245.484)" fill="#ffffff"/> </g> </svg></div>
 
@@ -1305,7 +1344,7 @@ footer{background:#f6f2e8!important;border-top:1px solid rgba(36,29,20,.08)!impo
 .rv-tr{height:7px;background:#edf1ee;border-radius:8px;overflow:hidden}
 .rv-fl{height:100%;background:#1d9e75;border-radius:8px}
 .rv-ins{background:#e8f5ee;border-radius:12px;padding:13px;margin-top:16px;font-size:12.5px;line-height:1.55;color:#255a49}
-.rv-ins b{display:flex;align-items:center;gap:6px;color:#0e6b4f;font:700 10px 'Manrope',sans-serif;letter-spacing:.1em;margin-bottom:5px}
+.rv-ins svg{width:13px;height:13px;fill:#1d9e75;flex:none}.rv-ins b{display:flex;align-items:center;gap:6px;color:#0e6b4f;font:700 10px 'Manrope',sans-serif;letter-spacing:.1em;margin-bottom:5px}
 .rv-ln{display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid #edf0ed;padding:12px 0;font-size:13.5px}
 .rv-ln:last-child{border:0}
 .rv-ln b{color:#17896a;white-space:nowrap}
@@ -2631,5 +2670,19 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
 
+<script id="motion3-js">
+(function(){
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;if(rm||!('IntersectionObserver' in window))return;
+var G=[['.ix-head h2,.ix-head p',0],['.ix-tabs',.1],['#features .ix-panel.on',.18],['.ix-pil>div',.08,1],
+['.rv-h,.rv-intro',0],['.rv-tabs',.1],['.rv-stage',.2,0,1],
+['.ex-h,.ex-intro',0],['.ex-steps',.1],['.ex-card',.2,0,1],['.ex-ctl',.3],
+['.by-h,.by-p',0],['.by-card',.12,1],['.by-q,#beyond .h3-btn',0],
+['.tl-h,.tl-p',0],['.tl-col',.12,1],['.tl-q,#tailored .h3-btn,.tl-note',0]];
+var els=[];
+G.forEach(function(g){var list=document.querySelectorAll(g[0]);[].forEach.call(list,function(e,i){e.classList.add('m-in');if(g[3])e.classList.add('m-scale');var d=(g[1]||0)+(g[2]?i*.12:i*.08);e.style.setProperty('--d',d.toFixed(2)+'s');els.push(e)})});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+els.forEach(function(e){io.observe(e)});
+})();
+</script>
 </body>
 </html>

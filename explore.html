@@ -116,6 +116,47 @@ footer{background:#fbf9f4;border-top:1px solid #ece7da;padding:26px 32px;display
 footer nav{display:flex;gap:22px;flex-wrap:wrap}footer a:hover{color:#1d9e75}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
+<style id="motion3">
+.m-in{opacity:0;transform:translateY(28px);transition:opacity .85s cubic-bezier(.22,1,.36,1),transform .85s cubic-bezier(.22,1,.36,1);transition-delay:var(--d,0s);will-change:opacity,transform}
+.m-in.on{opacity:1;transform:none}
+.m-in.m-scale{transform:translateY(24px) scale(.97)}.m-in.m-scale.on{transform:none}
+@keyframes h3up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.hero3 h1{animation:h3up 1s cubic-bezier(.22,1,.36,1) .05s both}
+.hero3 .h3-sub{animation:h3up 1s cubic-bezier(.22,1,.36,1) .28s both}
+.hero3 .h3-btn{animation:h3up 1s cubic-bezier(.22,1,.36,1) .45s both}
+.hero3 .h3-checks li{animation:h3up .9s cubic-bezier(.22,1,.36,1) both}
+.hero3 .h3-checks li:nth-child(1){animation-delay:.62s}.hero3 .h3-checks li:nth-child(2){animation-delay:.72s}.hero3 .h3-checks li:nth-child(3){animation-delay:.82s}
+.hero3 h1 em{animation:h3up 1s cubic-bezier(.22,1,.36,1) .2s both}
+@keyframes wdrift{from{transform:translateX(-2%)}to{transform:translateX(2%)}}
+.wave3 path,.tl-wave path{animation:wdrift 9s ease-in-out infinite alternate}
+.wave3 path+path,.tl-wave path+path{animation-duration:12s;animation-direction:alternate-reverse}
+@keyframes mgrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes mgrowy{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+.rv-fl,.ex-fl{transform-origin:left;animation:mgrow .9s cubic-bezier(.22,1,.36,1) both}
+.rv-br:nth-of-type(2) .rv-fl,.ex-br:nth-of-type(2) .ex-fl{animation-delay:.08s}
+.rv-br:nth-of-type(3) .rv-fl,.ex-br:nth-of-type(3) .ex-fl{animation-delay:.16s}
+.rv-br:nth-of-type(4) .rv-fl,.ex-br:nth-of-type(4) .ex-fl{animation-delay:.24s}
+.rv-col{transform-origin:bottom;animation:mgrowy .8s cubic-bezier(.22,1,.36,1) both}
+.rv-col:nth-child(2){animation-delay:.08s}.rv-col:nth-child(3){animation-delay:.16s}.rv-col:nth-child(4){animation-delay:.24s}.rv-col:nth-child(5){animation-delay:.32s}
+.by-mini .bars i{transform-origin:bottom;transform:scaleY(0)}
+.by-card.on .bars i{animation:mgrowy .9s cubic-bezier(.22,1,.36,1) both}
+.by-card.on .bars i:nth-child(2){animation-delay:.1s}.by-card.on .bars i:nth-child(3){animation-delay:.2s}.by-card.on .bars i:nth-child(4){animation-delay:.3s}.by-card.on .bars i:nth-child(5){animation-delay:.4s}
+.by-card.on .bars i{transform:none}
+.rv-stage,.ex-card,.by-card,.tl-ic,.q,.step,.sig,.ix-panel,.form{transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s,border-color .35s}
+.rv-stage:hover,.ex-card:hover{transform:translateY(-4px);box-shadow:0 32px 70px rgba(14,71,59,.18)}
+.by-card:hover{transform:translateY(-5px);box-shadow:0 26px 60px rgba(14,71,59,.14)}
+.by-card.go:hover{box-shadow:0 30px 70px rgba(29,158,117,.26)}
+.tl-col:hover .tl-ic{transform:translateY(-4px) scale(1.04);box-shadow:0 14px 30px rgba(29,158,117,.2)}
+.rv-tab{transition:padding .25s,background .25s}.rv-tab:hover{background:rgba(29,158,117,.05)}
+.rv-tab strong,.ex-steps button,.ix-tab{transition:color .2s,transform .2s,background .2s,border-color .2s}
+.ex-steps button:hover .ex-c{transform:scale(1.08);border-color:#1d9e75}
+.h3-btn svg,.btn svg{transition:transform .25s cubic-bezier(.22,1,.36,1)}.h3-btn:hover svg,.btn:hover svg{transform:translateX(5px)}
+.ix-link{display:inline-block;transition:transform .2s}.ix-link:hover{transform:translateX(4px);text-decoration:none}
+.hero h1{animation:h3up 1s cubic-bezier(.22,1,.36,1) .05s both}.hero .intro{animation:h3up 1s cubic-bezier(.22,1,.36,1) .25s both}.hero .btn{animation:h3up 1s cubic-bezier(.22,1,.36,1) .42s both}.hero .fine{animation:h3up 1s cubic-bezier(.22,1,.36,1) .55s both}
+.hero .wave path{animation:wdrift 9s ease-in-out infinite alternate}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){.m-in{opacity:1!important;transform:none!important;transition:none!important}.hero3 *,.wave3 path,.tl-wave path,.rv-fl,.ex-fl,.rv-col{animation:none!important}.by-mini .bars i{transform:none}}
+</style>
 </head>
 <body>
 <header class="hd">
@@ -239,6 +280,16 @@ var d=new FormData(f),first=(d.get('name')||'').trim().split(' ')[0];
 if(!ENDPOINT){console.log('Explore form (not sent):',Object.fromEntries(d));r.textContent='Preview mode: this form is not connected yet, so nothing was sent. Add the form endpoint before launch.';return}
 fetch(ENDPOINT,{method:'POST',body:d,headers:{Accept:'application/json'}}).then(function(x){if(!x.ok)throw 0;f.reset();r.textContent='Thank you, '+first+'. We’ll be in touch shortly to schedule your discovery conversation.'}).catch(function(){r.textContent='Something went wrong. Please try again or email us directly.'});
 r.focus()});
+})();
+</script>
+<script id="motion3-js">
+(function(){
+var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;if(rm||!('IntersectionObserver' in window))return;
+var G=[['section>.wrap>h2,section>.wrap>.intro,.kicker',0],['.qgrid .q',.1,1],['.tabs',.1],['.case',.2,0,1],['.steps .step',.12,1],['.conv>div:first-child',0],['.form',.15,0,1],['.closing h2,.closing p',0],['.flow .sig,.flow .eng',.1,1]];
+var els=[];
+G.forEach(function(g){var list=document.querySelectorAll(g[0]);[].forEach.call(list,function(e,i){e.classList.add('m-in');if(g[3])e.classList.add('m-scale');var d=(g[1]||0)+(g[2]?i*.12:i*.08);e.style.setProperty('--d',d.toFixed(2)+'s');els.push(e)})});
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.1,rootMargin:'0px 0px -40px 0px'});
+els.forEach(function(e){io.observe(e)});
 })();
 </script>
 </body>
