@@ -35,7 +35,7 @@ h1,h2,h3{font-family:'Newsreader',Georgia,serif;font-weight:500;letter-spacing:-
 section{padding:104px 0}
 section h2{font-size:clamp(34px,4.4vw,56px)}
 /* hero */
-.hero{position:relative;padding:170px 0 120px;background:radial-gradient(ellipse at 50% 0%,rgba(29,158,117,.12),transparent 62%),#fbf9f4;text-align:center;overflow:hidden}
+.hero{position:relative;padding:170px 0 96px;background:radial-gradient(ellipse at 50% 0%,rgba(29,158,117,.12),transparent 62%),#fbf9f4;text-align:center;overflow:hidden}
 .hero h1{font-size:clamp(40px,6vw,80px);max-width:960px;margin:0 auto}
 .hero .btn{margin-top:36px}
 .hero .fine{margin-top:14px}
@@ -65,7 +65,6 @@ section h2{font-size:clamp(34px,4.4vw,56px)}
 .cn:before,.cn:after{content:'';position:absolute;top:-3px;width:7.5px;height:7.5px;border-radius:50%;background:#1d9e75;opacity:.55}
 .cn:before{left:-4px}.cn:after{right:-4px}
 @media(max-width:900px){.flow{grid-template-columns:1fr;gap:0}.cn,.cn:last-of-type{width:1.5px;height:38px;margin:0 auto;background:linear-gradient(180deg,rgba(29,158,117,.15),rgba(29,158,117,.55))}.cn:before,.cn:after{left:-3px;right:auto}.cn:before{top:-4px}.cn:after{top:auto;bottom:-4px}.eng{margin:0 auto}}
-.wave{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:100px;pointer-events:none}
 @media(max-width:860px){.flow{grid-template-columns:1fr}}
 /* questions */
 .alt{background:#f6f2e8}
@@ -126,7 +125,7 @@ fieldset{border:0;margin:6px 0 18px}legend{font:600 14px 'Inter',sans-serif;marg
 #result{display:none;margin-top:16px;padding:14px 16px;border-radius:12px;background:#e3f3ec;color:#0e6b4f;font-size:14.5px}
 @media(max-width:900px){.conv{grid-template-columns:1fr;gap:34px}.fields,.checks{grid-template-columns:1fr}}
 /* closing + footer */
-.closing{text-align:center;padding:110px 24px 150px;background:#f6f2e8;position:relative;overflow:hidden}
+.closing{text-align:center;padding:110px 24px 110px;background:#f6f2e8;position:relative;overflow:hidden}
 .closing h2{font-size:clamp(32px,4.4vw,56px);max-width:860px;margin:0 auto}
 .closing p{margin-top:16px;color:rgba(36,29,20,.66);font-size:17px}
 footer{background:#fbf9f4;border-top:1px solid #ece7da;padding:26px 32px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-size:13.5px;color:rgba(36,29,20,.6)}
@@ -145,8 +144,6 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}footer a:hover{color:#1d9e75}
 .hero3 .h3-checks li:nth-child(1){animation-delay:.62s}.hero3 .h3-checks li:nth-child(2){animation-delay:.72s}.hero3 .h3-checks li:nth-child(3){animation-delay:.82s}
 .hero3 h1 em{animation:h3up 1s cubic-bezier(.22,1,.36,1) .2s both}
 @keyframes wdrift{from{transform:translateX(-2%)}to{transform:translateX(2%)}}
-.wave3 path,.tl-wave path{animation:wdrift 9s ease-in-out infinite alternate}
-.wave3 path+path,.tl-wave path+path{animation-duration:12s;animation-direction:alternate-reverse}
 @keyframes mgrow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 @keyframes mgrowy{from{transform:scaleY(0)}to{transform:scaleY(1)}}
 .rv-fl,.ex-fl{transform-origin:left;animation:mgrow .9s cubic-bezier(.22,1,.36,1) both}
@@ -170,7 +167,6 @@ footer nav{display:flex;gap:22px;flex-wrap:wrap}footer a:hover{color:#1d9e75}
 .h3-btn svg,.btn svg{transition:transform .25s cubic-bezier(.22,1,.36,1)}.h3-btn:hover svg,.btn:hover svg{transform:translateX(5px)}
 .ix-link{display:inline-block;transition:transform .2s}.ix-link:hover{transform:translateX(4px);text-decoration:none}
 .hero h1{animation:h3up 1s cubic-bezier(.22,1,.36,1) .05s both}.hero .intro{animation:h3up 1s cubic-bezier(.22,1,.36,1) .25s both}.hero .btn{animation:h3up 1s cubic-bezier(.22,1,.36,1) .42s both}.hero .fine{animation:h3up 1s cubic-bezier(.22,1,.36,1) .55s both}
-.hero .wave path{animation:wdrift 9s ease-in-out infinite alternate}
 html{scroll-behavior:smooth}
 @media(prefers-reduced-motion:reduce){.m-in{opacity:1!important;transform:none!important;transition:none!important}.hero3 *,.wave3 path,.tl-wave path,.rv-fl,.ex-fl,.rv-col{animation:none!important}.by-mini .bars i{transform:none}}
 </style>
@@ -199,7 +195,6 @@ html{scroll-behavior:smooth}
       <div class="sig go"><div class="top"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 20h18"/><path d="M6 20v-4M12 20v-7M18 20v-10"/><path d="M3 10l6-5 4 3 8-6M16.5 2H21v4.5" transform="translate(0 1)"/></svg></div><small>02 / YOUR GROWTH</small></div><strong>Intelligent action</strong><div class="chips"><span>Relevant opportunities</span><span>Clear priorities</span><span>Greater production</span></div></div>
     </div>
   </div>
-  <svg class="wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 C240 14 420 14 640 52 S1080 90 1440 34 L1440 100 L0 100Z" fill="#e3f3ec" opacity=".7"/></svg>
 </section>
 
 <section class="alt">
@@ -268,7 +263,6 @@ html{scroll-behavior:smooth}
 <section class="closing">
   <h2>We don't begin with our software.<br><em>We begin with your potential.</em></h2>
   <p>Your business. Your sales amplifier.</p>
-  <svg class="wave" viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 C240 14 420 14 640 52 S1080 90 1440 34 L1440 100 L0 100Z" fill="#e3f3ec" opacity=".75"/></svg>
 </section>
 </main>
 <footer>
