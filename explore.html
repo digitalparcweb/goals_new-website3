@@ -105,7 +105,7 @@ section h2{font-size:clamp(34px,4.4vw,56px)}
 .step h3{font-size:26px;margin-bottom:8px}.step p{font-size:14.5px;color:rgba(36,29,20,.68);line-height:1.6}
 @media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:560px){.steps{grid-template-columns:1fr}}
 /* conversion */
-.conv{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.conv{display:grid;grid-template-columns:.78fr 1.22fr;gap:52px;align-items:start}
 .conv>div:first-child p{margin-top:18px;color:rgba(36,29,20,.7);line-height:1.7;font-size:17px}
 .expect{margin-top:30px;background:#fff;border:1px solid #e8e5dc;border-radius:22px;padding:26px 28px}
 .expect h3{font-size:24px;margin-bottom:10px}
@@ -124,6 +124,46 @@ fieldset{border:0;margin:6px 0 18px}legend{font:600 14px 'Inter',sans-serif;marg
 .form .btn{width:100%;justify-content:center;margin-top:18px}
 #result{display:none;margin-top:16px;padding:14px 16px;border-radius:12px;background:#e3f3ec;color:#0e6b4f;font-size:14.5px}
 @media(max-width:900px){.conv{grid-template-columns:1fr;gap:34px}.fields,.checks{grid-template-columns:1fr}}
+/* form polish */
+.form{padding:40px 38px 36px}
+.form h3{font-size:32px;margin-bottom:6px}
+.form .sub{font:400 15px/1.5 'Inter',sans-serif;color:rgba(36,29,20,.6);margin-bottom:26px}
+.fields{gap:18px 16px;margin-bottom:24px}
+.form label{font:600 13px/1.3 'Inter',sans-serif;color:#241d14;letter-spacing:.005em}
+.form label em{color:#1d9e75;font-style:normal}
+.form input,.form select,.form textarea{margin-top:8px;height:48px;font:400 15px 'Inter',sans-serif;color:#241d14;background:#fff;border:1px solid #e0dac9;border-radius:12px;padding:0 15px;transition:border-color .2s,box-shadow .2s;appearance:none;-webkit-appearance:none}
+.form textarea{height:auto;min-height:96px;padding:13px 15px;line-height:1.5;resize:vertical}
+.form input::placeholder,.form textarea::placeholder{color:#aaa391;font-weight:400}
+.form input:hover,.form select:hover,.form textarea:hover{border-color:#c9c2b0}
+.form input:focus,.form select:focus,.form textarea:focus{outline:0;border-color:#1d9e75;box-shadow:0 0 0 4px rgba(29,158,117,.14)}
+.form select{padding-right:42px;cursor:pointer;color:#241d14;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236b665a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E") no-repeat right 14px center/18px}
+.form fieldset{margin:0 0 24px}
+.form legend{font:600 13px/1.3 'Inter',sans-serif;margin-bottom:4px}
+.form fieldset .fine{font-size:13px;margin-bottom:14px!important}
+.checks{display:flex;flex-wrap:wrap;gap:10px}
+.checks label.pill{position:relative;display:inline-flex!important;cursor:pointer;background:none;border:0;border-radius:0;padding:0;font-size:0}
+.pill input{position:absolute;opacity:0;width:0;height:0;margin:0!important;padding:0!important;border:0!important;box-shadow:none!important}
+.pill span{font-size:13.5px;display:inline-flex;align-items:center;gap:9px;padding:9px 15px 9px 11px;border:1px solid #e0dac9;border-radius:999px;background:#fff;font:500 13.5px/1.2 'Inter',sans-serif;color:rgba(36,29,20,.8);transition:all .18s}
+.pill span:before{content:'';flex:none;width:17px;height:17px;border-radius:50%;border:1.5px solid #cfc8b6;background:#fff center/10px no-repeat;transition:all .18s}
+.pill:hover span{border-color:#1d9e75}
+.pill input:checked+span{background:#e3f3ec;border-color:#1d9e75;color:#0e6b4f}
+.pill input:checked+span:before{background-color:#1d9e75;border-color:#1d9e75;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'%3E%3Cpath d='M2 5.2l2 2L8 3' fill='none' stroke='%23fff' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+.pill input:focus-visible+span{box-shadow:0 0 0 4px rgba(29,158,117,.18)}
+.form .btn{margin-top:22px}
+@media(max-width:600px){.form{padding:28px 20px}}
+/* form compact */
+.form{padding:30px 32px 28px}
+.form h3{font-size:28px;margin-bottom:18px}
+.fields{gap:14px 14px;margin-bottom:18px}
+.form input,.form select{height:44px;margin-top:6px}
+.form textarea{min-height:72px;margin-top:6px}
+.form fieldset{margin:0 0 16px}
+.form fieldset .fine{margin-bottom:10px!important}
+.checks{gap:8px}
+.pill span{padding:7px 13px 7px 9px;font-size:13px;gap:8px}
+.pill span:before{width:15px;height:15px}
+.form .btn{margin-top:16px;padding:15px 30px}
+@media(max-width:600px){.form{padding:24px 18px}}
 /* closing + footer */
 .closing{text-align:center;padding:110px 24px 110px;background:#f6f2e8;position:relative;overflow:hidden}
 .closing h2{font-size:clamp(32px,4.4vw,56px);max-width:860px;margin:0 auto}
@@ -245,9 +285,9 @@ html{scroll-behavior:smooth}
     <form class="form" id="form" novalidate>
       <h3>Let's get acquainted.</h3>
       <div class="fields">
-        <label>Full name *<input name="name" autocomplete="name" required placeholder="Your name"></label>
-        <label>Business email *<input type="email" name="email" autocomplete="email" required placeholder="you@company.com"></label>
-        <label>Company name *<input name="company" autocomplete="organization" required placeholder="Your organization"></label>
+        <label>Full name <em>*</em><input name="name" autocomplete="name" required placeholder="Your name"></label>
+        <label>Business email <em>*</em><input type="email" name="email" autocomplete="email" required placeholder="you@company.com"></label>
+        <label>Company name <em>*</em><input name="company" autocomplete="organization" required placeholder="Your organization"></label>
         <label>Company website<input name="website" placeholder="www.company.com"></label>
         <label>Industry<select name="industry"><option value="">Select industry</option><option>Insurance</option><option>Manufacturing</option><option>Franchise</option><option>Wealth management</option><option>Technology &amp; SaaS</option><option>Real estate</option><option>Staffing &amp; recruiting</option><option>Home services</option><option>Other</option></select></label>
         <label>Sales organization size<select name="size"><option value="">Select size</option><option>1–10</option><option>11–50</option><option>51–100</option><option>101–500</option><option>501–1,000</option><option>1,000+</option></select></label>
@@ -264,6 +304,20 @@ html{scroll-behavior:smooth}
   <h2>We don't begin with our software.<br><em>We begin with your potential.</em></h2>
   <p>Your business. Your sales amplifier.</p>
 </section>
+<style id="closing-band-css">
+#closing{background:linear-gradient(135deg,#1d9e75,#17896a);position:relative;overflow:hidden;padding:116px 24px 120px;text-align:center}
+#closing:before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 760px 380px at 50% 0%,rgba(255,255,255,.18),transparent 70%);pointer-events:none}
+#closing .cl-in{position:relative;max-width:900px;margin:0 auto}
+#closing h3.cl-h{font:500 clamp(32px,4.6vw,58px)/1.08 'Newsreader',Georgia,serif!important;letter-spacing:-.025em;color:#fff!important;margin:0}
+#closing .cl-btn{display:inline-flex;align-items:center;gap:10px;margin-top:36px;background:#fff;color:#0e6b4f!important;font:600 17px 'Inter',sans-serif;padding:17px 34px;border-radius:14px;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.18);transition:transform .2s,background .2s}
+#closing .cl-btn:hover{background:#f3fbf7;transform:translateY(-2px)}
+#closing .cl-btn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+#closing .cl-btn:hover svg{transform:translateX(5px)}
+#closing .cl-note{margin-top:22px;font:italic 400 15px 'Inter',sans-serif;color:rgba(255,255,255,.85)}
+</style>
+<section id="closing"><div class="cl-in"><h3 class="cl-h">What could Goals.com do for your business?</h3>
+  <a class="cl-btn" href="#discover">Explore What's Possible <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <p class="cl-note">A conversation about your business. Not a conventional software demo.</p></div></section>
 </main>
 <footer>
   <span>&copy; 2026 Goals.com</span>
@@ -282,8 +336,8 @@ document.getElementById('dash').innerHTML='<div class="dh"><span>Opportunity int
 cases.forEach(function(c,i){var b=document.createElement('button');b.className='tab';b.type='button';b.setAttribute('role','tab');b.textContent=c[0];b.onclick=function(e){if(e&&e.isTrusted)clearInterval(timer);show(i)};b.onkeydown=function(e){if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();var n=(i+(e.key==='ArrowRight'?1:cases.length-1))%cases.length;show(n);tabs.children[n].focus()}};tabs.appendChild(b)});
 show(0);
 if(!matchMedia('(prefers-reduced-motion:reduce)').matches)timer=setInterval(function(){show((cur+1)%cases.length)},6500);
-var objectives=['Identify untapped sales opportunities','Generate more revenue from existing customers','Increase individual sales production','Amplify production across a distribution network','Improve sales execution and conversion','Leverage AI to create a competitive advantage','Develop a specialized sales technology experience','I’m curious to explore what’s possible'];
-document.getElementById('checks').innerHTML=objectives.map(function(x){return '<label><input type="checkbox" name="objectives" value="'+x+'">'+x+'</label>'}).join('');
+var objectives=['Identify untapped opportunities','Grow revenue from existing customers','Increase individual production','Amplify across a distribution network','Improve execution and conversion','Use AI for a competitive edge','Build a specialized experience','Just curious what\u2019s possible'];
+document.getElementById('checks').innerHTML=objectives.map(function(x){return '<label class="pill"><input type="checkbox" name="objectives" value="'+x+'"><span>'+x+'</span></label>'}).join('');
 document.getElementById('form').addEventListener('submit',function(e){e.preventDefault();var f=e.target,r=document.getElementById('result');
 var req=f.querySelectorAll('[required]'),ok=true;[].forEach.call(req,function(i){if(!i.value.trim()){ok=false;i.style.borderColor='#d4553b'}else i.style.borderColor=''});
 r.style.display='block';
