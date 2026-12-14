@@ -8899,6 +8899,20 @@ document.addEventListener('DOMContentLoaded', function() { renderPodEpisodes(); 
 <!-- /view-sales-performance -->
 
 
+<style id="closing-band-css">
+#closing{background:linear-gradient(135deg,#1d9e75,#17896a);position:relative;overflow:hidden;padding:116px 24px 120px;text-align:center}
+#closing:before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 760px 380px at 50% 0%,rgba(255,255,255,.18),transparent 70%);pointer-events:none}
+#closing .cl-in{position:relative;max-width:900px;margin:0 auto}
+#closing h3.cl-h{font:500 clamp(32px,4.6vw,58px)/1.08 'Newsreader',Georgia,serif!important;letter-spacing:-.025em;color:#fff!important;margin:0}
+#closing .cl-btn{display:inline-flex;align-items:center;gap:10px;margin-top:36px;background:#fff;color:#0e6b4f!important;font:600 17px 'Inter',sans-serif;padding:17px 34px;border-radius:14px;text-decoration:none;box-shadow:0 12px 30px rgba(0,0,0,.18);transition:transform .2s,background .2s}
+#closing .cl-btn:hover{background:#f3fbf7;transform:translateY(-2px)}
+#closing .cl-btn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .25s}
+#closing .cl-btn:hover svg{transform:translateX(5px)}
+#closing .cl-note{margin-top:22px;font:italic 400 15px 'Inter',sans-serif;color:rgba(255,255,255,.85)}
+</style>
+<section id="closing"><div class="cl-in"><h3 class="cl-h">What could Goals.com do for your business?</h3>
+  <a class="cl-btn" href="../explore.html">Explore What's Possible <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <p class="cl-note">A conversation about your business. Not a conventional software demo.</p></div></section>
 <footer class="fa">
   <div class="fa-top"><a class="fa-logo" href="../index.html" aria-label="Goals.com home"><svg width="86" height="54" viewBox="0 0 115.245 72.029" style="overflow:visible"><use href="#footer-logo-mark"></use></svg></a><div class="fa-cols"><div class="fa-col"><h4>Platform</h4><a href="#" onclick="showView('goals');return false;">Goals</a><a href="#" onclick="showView('crm');return false;">Pipeline CRM</a><a href="#" onclick="showView('ai-insights');return false;">Ace AI</a><a href="#" onclick="showView('reporting');return false;">Reporting</a><a href="#" onclick="showView('forecast');return false;">Forecasting</a><a href="#" onclick="showView('highlights');return false;">Highlights</a><a href="#" onclick="showView('chat');return false;">Chat</a></div><div class="fa-col"><h4>Compensation</h4><a href="#" onclick="showView('commissions');return false;">Commissions</a><a href="#" onclick="showView('bonuses');return false;">Bonuses</a><a href="#" onclick="showView('contests');return false;">Contests</a></div><div class="fa-col"><h4>Marketing</h4><a href="#" onclick="showView('marketing');return false;">Contracts and invoices</a><a href="#" onclick="showView('email-marketing');return false;">Email marketing</a><a href="#" onclick="showView('automations');return false;">Automations</a></div><div class="fa-col"><h4>Industries</h4><a href="#" onclick="showView('insurance');return false;">Insurance</a><a href="#" onclick="showView('franchise');return false;">Franchise</a><a href="#" onclick="showView('sales-performance');return false;">Sales performance</a></div><div class="fa-col"><h4>Company</h4><a href="#" onclick="showView('podcast');return false;">Podcast</a><a href="#" onclick="showView('contact');return false;">Contact</a></div></div></div>
   <div class="fa-bot"><p>&copy; 2026 Goals.com. All rights reserved.</p><div><a href="#">Privacy</a><a href="#">Terms</a><a href="#">Security</a></div></div>
@@ -8916,7 +8930,7 @@ document.addEventListener('DOMContentLoaded', function() { renderPodEpisodes(); 
 <div id="videoModal" class="video-modal" onclick="if(event.target===this){closeVideoModal();}">
   <div class="video-modal-box">
     <button type="button" class="video-modal-close" aria-label="Close video" onclick="closeVideoModal();event.stopPropagation();">&#10005;</button>
-    <iframe id="videoModalIframe" src="" title="Video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <a class="vm-alt" href="https://youtu.be/tBPIBbe_51U" target="_blank" rel="noopener" style="position:absolute;left:0;right:0;top:calc(100% + 14px);text-align:center;color:#fff;font:500 14px Inter,sans-serif;opacity:.85;text-decoration:underline">Trouble playing? Watch on YouTube</a><iframe id="videoModalIframe" referrerpolicy="strict-origin-when-cross-origin" src="" title="Video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
   </div>
 </div>
 
@@ -10150,7 +10164,7 @@ document.addEventListener('DOMContentLoaded', function() {
     for(var i=0;i<all.length;i++){
       var el=all[i];
       if(/^(SCRIPT|STYLE|NOSCRIPT|BR|LINK|META)$/i.test(el.tagName))continue;
-      if(el.closest('.view:not(.active)')||el.closest('.gd-stage,.gd-mini,.lv-tog,.lv-pill,.amp-go,.amp-bg,.gd-nudge a,.pr5-save,.pr5-feat .pr5-cta'))continue;
+      if(el.closest('.view:not(.active)')||el.closest('.gd-stage,.gd-mini,.video-modal,.lv-tog,.lv-pill,.amp-go,.amp-bg,.gd-nudge a,.pr5-save,.pr5-feat .pr5-cta'))continue;
       var svgc=el instanceof SVGElement,cs=getComputedStyle(el);
       if(!svgc){
         var bg=parse(cs.backgroundColor),pe=el.parentElement;
@@ -10467,5 +10481,21 @@ footer.fa{background:#f6f2e8!important;border-top:1px solid #e8e3d4;padding:56px
 .ins-equity h2,.ins-equity h3,.ins-equity p,.ins-equity li,.ins-equity span,.ins-equity div{color:#241d14}
 .ins-equity [class*=val],.ins-equity em{color:#1d9e75}
 </style>
+<script id="light-text-fix">(function(){
+function num(c){var m=c.match(/[\d.]+/g);return m?m.map(Number):[0,0,0,1]}
+function lum(r,g,b){return[r,g,b].map(function(v){v/=255;return v<=.03928?v/12.92:Math.pow((v+.055)/1.055,2.4)}).reduce(function(a,v,i){return a+v*[.2126,.7152,.0722][i]},0)}
+function effBg(e){var x=e;while(x&&x!==document.documentElement){var s=getComputedStyle(x);if(/url\(/.test(s.backgroundImage))return null;var m=num(s.backgroundColor);if((m[3]===undefined?1:m[3])>.5)return lum(m[0],m[1],m[2]);x=x.parentElement}return .95}
+function run(){var v=document.querySelector('.view.active');if(!v)return;
+ var els=v.querySelectorAll('*'),i,e;
+ for(i=0;i<els.length;i++){e=els[i];if(e.__lf)continue;if(!e.firstChild||e.closest('svg,img,video'))continue;
+  var has=false;for(var n=e.firstChild;n;n=n.nextSibling){if(n.nodeType===3&&n.nodeValue.trim()){has=true;break}}
+  if(!has)continue;e.__lf=1;var cs=getComputedStyle(e),c=num(cs.color);
+  if(Math.min(c[0],c[1],c[2])<205)continue;
+  var bg=effBg(e);if(bg===null||bg<.7)continue;
+  var a=c[3]===undefined?1:c[3];e.style.setProperty('color',a<1?'rgba(36,29,20,'+Math.max(a,.72)+')':'#241d14','important');}
+}
+setInterval(run,500);window.addEventListener('hashchange',function(){setTimeout(run,150)});run();
+})();
+</script>
 </body>
 </html>
